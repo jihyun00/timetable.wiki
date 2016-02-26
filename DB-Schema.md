@@ -1,1 +1,1 @@
-![DB Schema](http://imgur.com/WJopgJO)
+- [DB Schema](https://www.dropbox.com/home?preview=Screen+Shot+2016-02-27+at+5.13.48+AM.png)
