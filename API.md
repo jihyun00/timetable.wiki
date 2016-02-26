@@ -1,4 +1,3 @@
-# API
 ## users
 #### `(get)` /users/{userId}
   * 사용자 정보를 가져옵니다.
