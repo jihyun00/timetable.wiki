@@ -11,7 +11,7 @@
 #### `(delete)` /users/{userId}
   * 사용자 정보를 삭제합니다(회원탈퇴).
 
-### timetables
+## timetables
 #### `(get)` /timetables/{timetableId}
   * 시간표를 가져옵니다.
 
@@ -24,7 +24,7 @@
 #### `(delete)` /timetables/{timetableId}
   * 시간표를 삭제합니다.
 
-### subjects
+## subjects
 #### `(get)` /subjects/{subjectId}
   * 과목을 가져옵니다.
 
@@ -37,7 +37,7 @@
 #### `(delete)` /subjects/{subjectId}
   * 과목을 삭제합니다.
 
-### categories
+## categories
 #### `(get)` /categories/{categoryId}
   * 카테고리를 가져옵니다.
 
@@ -50,7 +50,7 @@
 #### `(delete)` /categories/{categoryId}
   * 카테고리를 삭제합니다.
 
-### paging
+## paging
   * offset과 limit로 구성
   * ex) /users?offset=10&limit=10
   * default값은 offset은 0, limit는 5입니다.
