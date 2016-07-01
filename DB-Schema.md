@@ -1,6 +1,6 @@
 ### [DB Schema](https://www.dropbox.com/home?preview=Screen+Shot+2016-02-27+at+5.13.48+AM.png)
 
-### DB Schema Tables
+### Tables
 #### `(Users)`
   * 사용자 정보를 담고 있는 테이블입니다.
 
